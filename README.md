@@ -123,5 +123,3 @@ Estou sempre aberto a trocar conhecimentos, colaborar em projetos e explorar nov
 <img src="https://komarev.com/ghpvc/?username=Rafssxx&color=2563eb&style=flat-square&label=Visitas+ao+perfil" alt="Visualizações do perfil"/>
 
 </div>
- 
-Simplifique esse readme, deve ser mais profissional
